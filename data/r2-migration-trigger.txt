@@ -1,1 +1,3 @@
 R2 migration retry after adding per-request timeouts; 2026-10-22T12:13:00.066Z
+
+2026-11-27: retry library media migration to R2 before storage cleanup.
