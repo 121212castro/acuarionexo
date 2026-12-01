@@ -9,6 +9,7 @@ export default {
         await env.MEDIA.list({limit:1});
         return json({app:"AcuarioNexo",estado:"operativo",base_de_datos:"conectada",almacenamiento:"conectado"});
       }
+      if (url.pathname === "/api/version") return json({version:"cloudflare-github-001"});
       if (url.pathname === "/api/library") {
         const {results} = await env.DB.prepare("SELECT id,title,scientific_name,entry_type,summary,cover_url FROM library_entries WHERE status = 'published' AND visibility = 'public' ORDER BY title,id LIMIT 50").all();
         return json({fichas:results});
