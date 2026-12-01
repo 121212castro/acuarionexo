@@ -1,0 +1,22 @@
+{
+  "name": "acuarionexo-api",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-30",
+  "keep_vars": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "acuarionexo-db",
+      "database_id": "76e04fba-1d5d-401e-967c-b468d061cfd9"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "MEDIA",
+      "bucket_name": "acuarionexo-media"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}
